@@ -1,0 +1,25 @@
+# PRNG-Tests/.gitignore
+
+# Python'un ürettiği geçici dosyalar
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortam klasörleri (eğer kullanıyorsan)
+venv/
+env/
+.env
+
+# Deney 01'in Çıktıları (Üretilen Diziler)
+# Bu .bin dosyaları çok büyük ve GitHub'a yüklenmemeli
+data/
+
+# Deney 04'ün Çıktıları (Test Sonuçları)
+# Bu .csv dosyaları her çalıştırmada yeniden üretilir
+results/
+
+# Deney 05'in Çıktıları (Anahtarlar ve Görüntüler)
+# Bunlar da yerel olarak üretilmelidir
+crypto_app/app_keys/
+crypto_app/app_outputs/
